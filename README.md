@@ -4,7 +4,7 @@ A complete LiveKit Agents voice agent where AssemblyAI handles both speech ends:
 
 - **Speech-to-text:** [AssemblyAI STT 3.7 Realtime Agent](https://www.assemblyai.com/products/streaming-speech-to-text) (`assemblyai-stt-3-7-realtime-agent`) through `assemblyai.STT`, with AssemblyAI's own end-of-turn signal (`turn_detection="stt"`, `mode="balanced"`).
 - **LLM:** OpenAI GPT-4o through the LiveKit OpenAI plugin.
-- **Text-to-speech:** [AssemblyAI text-to-speech](https://www.assemblyai.com/products/text-to-speech) (`assemblyai-tts-1`) through `assemblyai.TTS`, with the voice Kyla (`aai-kyla`) and word-aligned transcripts.
+- **Text-to-speech:** [AssemblyAI text-to-speech](https://www.assemblyai.com/products/text-to-speech) (AssemblyAI-TTS-1.1, `assemblyai-tts-1-1`) through `assemblyai.TTS`, with the voice Kyla (`aai-kyla`) and word-aligned transcripts.
 
 This is the companion repo for the tutorial: [Build a voice agent with LiveKit: AssemblyAI speech-to-text and text-to-speech](https://www.assemblyai.com/blog/build-voice-agent-livekit).
 

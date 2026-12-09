@@ -23,7 +23,7 @@ async def entrypoint(ctx: agents.JobContext):
     await ctx.connect()
 
     tts = assemblyai.TTS(
-        model="assemblyai-tts-1",
+        model="assemblyai-tts-1-1",
         voice=KYLA,
     )
     tts.prewarm()  # Open the TTS session now, not on the first reply
