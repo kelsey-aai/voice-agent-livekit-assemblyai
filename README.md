@@ -62,6 +62,6 @@ python agent.py dev
 ## Learn more
 
 - [Tutorial: Build a voice agent with LiveKit](https://www.assemblyai.com/blog/build-voice-agent-livekit)
-- [AssemblyAI on LiveKit (docs)](https://www.assemblyai.com/docs/voice-agents/livekit-universal-3-6-pro)
+- [AssemblyAI on LiveKit (docs)](https://www.assemblyai.com/docs/voice-agents/livekit)
 - [Model selection](https://www.assemblyai.com/docs/streaming/select-the-speech-model)
 - [Streaming TTS on LiveKit](https://www.assemblyai.com/docs/tts/livekit)
